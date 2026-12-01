@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Support/AppIcon.png" alt="Notch Prompter icon" width="160">
+</p>
+
 # Notch Prompter
 
 A teleprompter for MacBooks with a notch. Your script or document sits right under the camera, so you can read while looking at the lens. It's hidden from screen sharing, so you can use it on video calls and in interviews.
@@ -48,4 +52,5 @@ To work on the code, open `Package.swift` in Xcode and press Run.
 ## Notes
 
 - **Screen sharing and screenshots:** by default the panel is kept out of screen sharing, recordings and screenshots. To take a screenshot, turn off **Hide from Screen Capture** in the menu-bar menu, then turn it back on. A red dot shows on the panel while it's off. Test it once with your own Teams or Zoom before an important call.
+- **App icon:** the source is `Support/AppIcon.svg`, and `Support/AppIcon.png` is the 1024px version made from it. The build script turns the PNG into the Mac icon file.
 - **Code layout:** `Sources/NotchPrompter/Scrolling/ScrollDriver.swift` is where a future voice-follow mode will plug in.
